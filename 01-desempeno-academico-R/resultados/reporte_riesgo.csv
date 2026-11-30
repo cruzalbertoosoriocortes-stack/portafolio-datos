@@ -1,0 +1,41 @@
+id,promedio,entregas,faltantes,tendencia,ultimas_3,riesgo,accion
+EST-14,3.73,5,5,-0.22,2.07,Riesgo alto,Contacto individual y plan de recuperación
+EST-08,4.33,7,3,0.11,4.67,Riesgo alto,Contacto individual y plan de recuperación
+EST-31,4.77,7,3,-0.13,6.2,Riesgo alto,Contacto individual y plan de recuperación
+EST-33,5.78,8,2,-0.23,6.7,Riesgo alto,Contacto individual y plan de recuperación
+EST-01,5.92,8,2,-0.39,6.27,Riesgo alto,Contacto individual y plan de recuperación
+EST-12,6.41,9,1,-0.32,6.07,Riesgo medio,Mensaje de seguimiento e invitación a asesoría
+EST-39,6.61,9,1,-0.36,3.7,Riesgo medio,Mensaje de seguimiento e invitación a asesoría
+EST-03,6.8,8,2,0.09,5.83,Riesgo medio,Mensaje de seguimiento e invitación a asesoría
+EST-19,6.9,8,2,-0.1,5.67,Riesgo medio,Mensaje de seguimiento e invitación a asesoría
+EST-04,6.94,8,2,0.02,6.13,Riesgo medio,Mensaje de seguimiento e invitación a asesoría
+EST-26,6.99,8,2,-0.14,8.5,Riesgo medio,Mensaje de seguimiento e invitación a asesoría
+EST-18,7.5,9,1,-0.07,7.97,Sin riesgo,Retroalimentación regular
+EST-20,7.66,9,1,-0.02,5.57,Sin riesgo,Retroalimentación regular
+EST-02,7.68,9,1,0.01,5.8,Sin riesgo,Retroalimentación regular
+EST-10,7.7,9,1,0,9,Sin riesgo,Retroalimentación regular
+EST-07,7.79,9,1,0.04,8.7,Sin riesgo,Retroalimentación regular
+EST-06,7.84,9,1,-0.13,8.17,Sin riesgo,Retroalimentación regular
+EST-27,7.91,9,1,0.02,9.13,Sin riesgo,Retroalimentación regular
+EST-32,7.96,9,1,-0.2,8.4,Sin riesgo,Retroalimentación regular
+EST-23,8.03,10,0,-0.04,7.67,Sin riesgo,Retroalimentación regular
+EST-13,8.05,9,1,-0.07,8.73,Sin riesgo,Retroalimentación regular
+EST-29,8.11,9,1,-0.01,8.9,Sin riesgo,Retroalimentación regular
+EST-15,8.27,10,0,-0.12,7.57,Sin riesgo,Retroalimentación regular
+EST-37,8.31,10,0,0.2,9.03,Sin riesgo,Retroalimentación regular
+EST-11,8.32,10,0,-0.05,7.87,Sin riesgo,Retroalimentación regular
+EST-28,8.34,10,0,0.1,8.97,Sin riesgo,Retroalimentación regular
+EST-05,8.46,10,0,-0.05,8.07,Sin riesgo,Retroalimentación regular
+EST-25,8.46,10,0,0.11,8.87,Sin riesgo,Retroalimentación regular
+EST-17,8.47,10,0,-0.08,8.4,Sin riesgo,Retroalimentación regular
+EST-34,8.54,10,0,-0.07,8.2,Sin riesgo,Retroalimentación regular
+EST-24,8.56,10,0,0.01,8.63,Sin riesgo,Retroalimentación regular
+EST-09,8.62,10,0,0.02,8.53,Sin riesgo,Retroalimentación regular
+EST-38,8.62,10,0,0.01,8.23,Sin riesgo,Retroalimentación regular
+EST-35,8.64,10,0,0.14,8.93,Sin riesgo,Retroalimentación regular
+EST-16,8.65,10,0,-0.13,7.63,Sin riesgo,Retroalimentación regular
+EST-36,8.67,10,0,0.03,8.63,Sin riesgo,Retroalimentación regular
+EST-40,8.76,10,0,0.04,8.9,Sin riesgo,Retroalimentación regular
+EST-22,8.9,10,0,-0.14,8.23,Sin riesgo,Retroalimentación regular
+EST-30,8.92,10,0,-0.13,8.67,Sin riesgo,Retroalimentación regular
+EST-21,9.05,10,0,0.18,9.73,Sin riesgo,Retroalimentación regular

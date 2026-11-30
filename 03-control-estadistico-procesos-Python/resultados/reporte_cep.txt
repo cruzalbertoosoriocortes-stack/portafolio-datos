@@ -1,0 +1,19 @@
+REPORTE DE CONTROL ESTADÍSTICO DEL PROCESO
+============================================
+Subgrupos: 25 de 5 piezas (125 mediciones)
+Especificación: 24.95 – 25.05 mm
+
+Gráfica X̄:  LC = 25.0077  LSC = 25.0218  LIC = 24.9937
+Gráfica R:  LC = 0.0244  LSC = 0.0515  LIC = 0.0000
+
+Señales en X̄: fuera de límites en subgrupos [13, 21, 22, 24, 25]; racha de 7+ en subgrupos [1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 14, 15, 16, 17, 18, 19, 20, 23]
+Señales en R: fuera de límites en subgrupos ninguno
+
+Sigma estimada (R̄/d2): 0.0105 mm
+Cp  = 1.59 → potencialmente capaz
+Cpk = 1.35 → capaz
+Fuera de especificación estimado: 27 ppm
+
+CONCLUSIÓN
+El proceso NO está bajo control estadístico: hay causas especiales que deben investigarse (por ejemplo, desgaste de herramienta, cambio de material u operador) antes de evaluar su capacidad.
+La variación es aceptable (Cp alto), pero el proceso está descentrado (Cpk menor): centrar la media en el valor nominal mejora la capacidad sin invertir en equipo nuevo.

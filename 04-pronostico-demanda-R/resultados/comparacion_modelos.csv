@@ -1,0 +1,4 @@
+modelo,MAPE,RMSE
+ARIMA,2.1,49
+Suavizamiento exponencial (ETS),2.4,57
+Ingenuo estacional,5.5,114
